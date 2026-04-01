@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LogicLaunch - Strategic Digital Transformation That Makes Sense</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy: #0A2540;
+            --charcoal: #2C3E50;
+            --accent: #FF6B35;
+            --accent-light: #FF8C61;
+            --teal: #06A77D;
+            --bg-light: #F8F9FA;
+            --white: #FFFFFF;
+            --gray: #6C757D;
+            --light-gray: #E9ECEF;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Work Sans', sans-serif;
+            color: var(--charcoal);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3 {
+            font-family: 'DM Serif Display', serif;
+            font-weight: 400;
+            line-height: 1.2;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1.5rem 5%;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+        }
+
+        nav .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.8rem;
+            color: var(--navy);
+            font-weight: 400;
+        }
+
+        .logo span {
+            color: var(--accent);
+        }
+
+        nav ul {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--charcoal);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent);
+        }
+
+        .cta-button {
+            background: var(--accent);
+            color: white;
+            padding: 0.8rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            display: inline-block;
+        }
+
+        .cta-button:hover {
+            background: var(--accent-light);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 107, 53, 0.3);
+        }
+
+        /* Hero Section */
+        .hero {
+            margin-top: 80px;
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, var(--navy) 0%, var(--charcoal) 100%);
+            color: white;
+            padding: 4rem 5%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(255,107,53,0.15) 0%, transparent 70%);
+            top: -200px;
+            right: -200px;
+            animation: pulse 8s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.5; }
+            50% { transform: scale(1.1); opacity: 0.8; }
+        }
+
+        .hero .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        .hero .tagline {
+            font-size: 1.5rem;
+            color: var(--accent-light);
+            margin-bottom: 2rem;
+            font-style: italic;
+            animation: fadeInUp 0.8s ease-out 0.2s backwards;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+            animation: fadeInUp 0.8s ease-out 0.4s backwards;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .stat {
+            text-align: center;
+            padding: 1.5rem;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-family: 'DM Serif Display', serif;
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        /* Section Styles */
+        section {
+            padding: 5rem 5%;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-header h2 {
+            font-size: 3rem;
+            color: var(--navy);
+            margin-bottom: 1rem;
+        }
+
+        .section-header .subtitle {
+            font-size: 1.2rem;
+            color: var(--gray);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Services Section */
+        .services {
+            background: var(--bg-light);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 0 5px 30px rgba(0,0,0,0.08);
+            transition: all 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            color: var(--navy);
+        }
+
+        .service-card p {
+            color: var(--gray);
+            margin-bottom: 1.5rem;
+        }
+
+        .service-features {
+            list-style: none;
+            margin-top: 1rem;
+        }
+
+        .service-features li {
+            padding: 0.5rem 0;
+            color: var(--charcoal);
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        .service-features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--teal);
+            font-weight: bold;
+        }
+
+        /* Our Edge Section */
+        .our-edge {
+            background: white;
+            padding: 5rem 5%;
+        }
+
+        .edge-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .edge-card {
+            background: var(--bg-light);
+            padding: 2rem;
+            border-radius: 15px;
+            border-left: 4px solid var(--accent);
+            transition: all 0.3s;
+        }
+
+        .edge-card:hover {
+            border-left-width: 8px;
+            transform: translateX(5px);
+            box-shadow: 0 5px 20px rgba(255, 107, 53, 0.15);
+        }
+
+        .edge-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .edge-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.8rem;
+            color: var(--navy);
+        }
+
+        .edge-card p {
+            color: var(--gray);
+            line-height: 1.6;
+        }
+
+        .edge-cta {
+            background: linear-gradient(135deg, var(--navy) 0%, var(--charcoal) 100%);
+            padding: 3rem;
+            border-radius: 20px;
+            text-align: center;
+            color: white;
+        }
+
+        .edge-cta h3 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: white;
+        }
+
+        .edge-cta p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Pricing Section */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .pricing-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 0 5px 30px rgba(0,0,0,0.08);
+            transition: all 0.3s;
+            position: relative;
+        }
+
+        .pricing-card.featured {
+            transform: scale(1.05);
+            background: var(--navy);
+            color: white;
+        }
+
+        .pricing-card.featured h3,
+        .pricing-card.featured .price {
+            color: white;
+        }
+
+        .pricing-card.featured .price-period {
+            color: var(--accent-light);
+        }
+
+        .popular-badge {
+            position: absolute;
+            top: -15px;
+            right: 20px;
+            background: var(--accent);
+            color: white;
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .pricing-card h3 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            color: var(--navy);
+        }
+
+        .price {
+            font-size: 3rem;
+            font-family: 'DM Serif Display', serif;
+            color: var(--accent);
+            margin: 1rem 0;
+        }
+
+        .price-period {
+            font-size: 1rem;
+            color: var(--gray);
+            font-family: 'Work Sans', sans-serif;
+        }
+
+        .pricing-features {
+            list-style: none;
+            margin: 2rem 0;
+        }
+
+        .pricing-features li {
+            padding: 0.8rem 0;
+            border-bottom: 1px solid var(--light-gray);
+        }
+
+        .pricing-card.featured .pricing-features li {
+            border-bottom-color: rgba(255,255,255,0.2);
+        }
+
+        /* ROI Calculator */
+        .roi-calculator {
+            background: var(--bg-light);
+            padding: 3rem;
+            border-radius: 20px;
+            margin-top: 4rem;
+        }
+
+        .calculator-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-top: 2rem;
+        }
+
+        .calculator-input {
+            margin-bottom: 1.5rem;
+        }
+
+        .calculator-input label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--navy);
+        }
+
+        .calculator-input input,
+        .calculator-input select {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid var(--light-gray);
+            border-radius: 10px;
+            font-size: 1rem;
+            font-family: 'Work Sans', sans-serif;
+        }
+
+        .calculator-input input:focus,
+        .calculator-input select:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+
+        .calculator-result {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        .result-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 1rem 0;
+            border-bottom: 1px solid var(--light-gray);
+        }
+
+        .result-row:last-child {
+            border-bottom: none;
+            margin-top: 1rem;
+            padding-top: 1.5rem;
+            border-top: 2px solid var(--accent);
+        }
+
+        .result-value {
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.5rem;
+            color: var(--teal);
+        }
+
+        .result-row:last-child .result-value {
+            font-size: 2rem;
+            color: var(--accent);
+        }
+
+        /* Testimonials */
+        .testimonials {
+            background: var(--navy);
+            color: white;
+        }
+
+        .testimonials .section-header h2,
+        .testimonials .section-header .subtitle {
+            color: white;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+
+        .testimonial-card {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            padding: 2rem;
+            border-radius: 15px;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .testimonial-text {
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .author-info h4 {
+            font-size: 1rem;
+            margin-bottom: 0.2rem;
+        }
+
+        .author-info p {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        .metrics {
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid rgba(255,255,255,0.2);
+            color: var(--accent-light);
+            font-weight: 600;
+        }
+
+        /* Tutorials Section */
+        .tutorials {
+            background: var(--bg-light);
+        }
+
+        .tutorials-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+        }
+
+        .tutorial-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: all 0.3s;
+        }
+
+        .tutorial-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .tutorial-tag {
+            background: var(--accent);
+            color: white;
+            padding: 0.5rem 1rem;
+            display: inline-block;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin: 1.5rem;
+        }
+
+        .tutorial-content {
+            padding: 0 1.5rem 1.5rem;
+        }
+
+        .tutorial-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--navy);
+        }
+
+        .tutorial-meta {
+            display: flex;
+            gap: 1rem;
+            color: var(--gray);
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+
+        .tutorial-card p {
+            color: var(--gray);
+            margin-bottom: 1rem;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, var(--accent) 0%, var(--accent-light) 100%);
+            color: white;
+            text-align: center;
+            padding: 5rem 5%;
+        }
+
+        .cta-section h2 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: white;
+        }
+
+        .cta-section p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+        }
+
+        .cta-button.secondary {
+            background: white;
+            color: var(--accent);
+        }
+
+        .cta-button.secondary:hover {
+            background: var(--bg-light);
+            transform: translateY(-2px);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--navy);
+            color: white;
+            padding: 3rem 5%;
+            text-align: center;
+        }
+
+        footer p {
+            opacity: 0.8;
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .hero .container,
+            .calculator-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .pricing-grid,
+            .services-grid,
+            .testimonials-grid,
+            .edge-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .tutorials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .pricing-card.featured {
+                transform: scale(1);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero .tagline {
+                font-size: 1.2rem;
+            }
+
+            nav ul {
+                display: none;
+            }
+
+            .hero-stats {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="logo">Logic<span>Launch</span></div>
+            <ul>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#testimonials">Success Stories</a></li>
+                <li><a href="#tutorials">Resources</a></li>
+            </ul>
+            <a href="#contact" class="cta-button">Start Your Launch</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div>
+                <h1>Where Logic Meets Launch</h1>
+                <p class="tagline">Strategic digital transformation that makes fundamental sense</p>
+                <p>Transform your business with data-driven strategies, compelling copy, and critical thinking that cuts through the noise. We combine human expertise with intelligent systems that work 24/7—so your marketing never sleeps, even when you do.</p>
+                <a href="#pricing" class="cta-button">Explore Plans</a>
+                
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number">280%</div>
+                        <div class="stat-label">Avg. ROI Increase</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">45+</div>
+                        <div class="stat-label">Launches Completed</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">3.2M</div>
+                        <div class="stat-label">Revenue Generated</div>
+                    </div>
+                </div>
+            </div>
+            <div></div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Think Different. Click Different.</h2>
+                <p class="subtitle">Three core services that transform digital presence into digital dominance</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🎯</div>
+                    <h3>Strategic Business Development</h3>
+                    <p>From analog to advantage. We map your digitization journey with fundamental thinking that drives real results.</p>
+                    <ul class="service-features">
+                        <li>Market positioning & competitive analysis</li>
+                        <li>Digital transformation roadmapping</li>
+                        <li>Revenue growth strategies</li>
+                        <li>Partnership development</li>
+                        <li><strong>24/7 intelligent monitoring & insights</strong></li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">✍️</div>
+                    <h3>Conversion Copywriting</h3>
+                    <p>Words that work. Copy that converts. Strategic messaging with personality, precision, and puns that perform.</p>
+                    <ul class="service-features">
+                        <li>Brand voice development</li>
+                        <li>Website & landing page copy</li>
+                        <li>Email campaigns that engage</li>
+                        <li>Social media content strategy</li>
+                        <li><strong>Automated performance optimization</strong></li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">📊</div>
+                    <h3>Digital Marketing Mastery</h3>
+                    <p>Data-driven campaigns that make sense and make money. Logic-based marketing for the attention economy.</p>
+                    <ul class="service-features">
+                        <li>SEO & content marketing</li>
+                        <li>Paid advertising optimization</li>
+                        <li>Intelligent automation systems</li>
+                        <li>Predictive analytics & tracking</li>
+                        <li><strong>Real-time campaign adjustments</strong></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Edge Section -->
+    <section class="our-edge">
+        <div class="container">
+            <div class="section-header">
+                <h2>The LogicLaunch Advantage</h2>
+                <p class="subtitle">What makes us different? We don't just strategize—we execute with intelligent systems that work 24/7</p>
+            </div>
+
+            <div class="edge-grid">
+                <div class="edge-card">
+                    <div class="edge-icon">⚡</div>
+                    <h3>Automated Strategic Insights</h3>
+                    <p>While you sleep, our systems analyze your data, identify opportunities, and prepare actionable recommendations. Wake up to insights, not questions.</p>
+                </div>
+
+                <div class="edge-card">
+                    <div class="edge-icon">🔍</div>
+                    <h3>Intelligent Campaign Optimization</h3>
+                    <p>Your campaigns adapt in real-time based on performance patterns. No more waiting weeks for reports—optimization happens continuously, automatically.</p>
+                </div>
+
+                <div class="edge-card">
+                    <div class="edge-icon">📈</div>
+                    <h3>Predictive Performance Tracking</h3>
+                    <p>Don't just see what happened—see what's likely to happen next. Our analytics engine identifies trends before they become obvious, giving you first-mover advantage.</p>
+                </div>
+
+                <div class="edge-card">
+                    <div class="edge-icon">🎯</div>
+                    <h3>Smart Content Recommendations</h3>
+                    <p>Know exactly what content to create, when to publish it, and where it will perform best. Data-driven decisions without the data overwhelm.</p>
+                </div>
+
+                <div class="edge-card">
+                    <div class="edge-icon">⏱️</div>
+                    <h3>Real-Time Competitive Monitoring</h3>
+                    <p>Stay ahead of your competition with automated market intelligence. We track what's working in your industry so you can adapt faster than your rivals.</p>
+                </div>
+
+                <div class="edge-card">
+                    <div class="edge-icon">🛡️</div>
+                    <h3>Automated Quality Assurance</h3>
+                    <p>Every campaign, every piece of copy, every strategy goes through our systematic quality checks. Consistency at scale, without the manual overhead.</p>
+                </div>
+            </div>
+
+            <div class="edge-cta">
+                <h3>The Result? You Get Strategy + Execution + Intelligence</h3>
+                <p>Most agencies give you strategy and hope you can execute. Most automation tools give you execution without strategy. We give you both—with intelligent systems that make your marketing smarter every day.</p>
+                <a href="#pricing" class="cta-button">See How It Works</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2>Investment That Makes Sense</h2>
+                <p class="subtitle">Subscription-based services designed for scalable growth</p>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Starter</h3>
+                    <div class="price">$1,999<span class="price-period">/month</span></div>
+                    <p>Perfect for startups beginning their digital journey</p>
+                    <ul class="pricing-features">
+                        <li>2 hours strategy consultation/month</li>
+                        <li>Basic digital marketing setup</li>
+                        <li>4 social media posts/week</li>
+                        <li>Monthly performance report</li>
+                        <li><strong>Automated insights dashboard</strong></li>
+                        <li>Email support</li>
+                        <li>Tutorial library access</li>
+                    </ul>
+                    <a href="#contact" class="cta-button">Start Launch</a>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="popular-badge">MOST POPULAR</div>
+                    <h3>Growth</h3>
+                    <div class="price">$4,499<span class="price-period">/month</span></div>
+                    <p>For companies serious about digital transformation</p>
+                    <ul class="pricing-features">
+                        <li>4 hours strategic consulting/month</li>
+                        <li>Comprehensive digital marketing</li>
+                        <li>2 conversion campaigns/month</li>
+                        <li>Bi-weekly strategy calls</li>
+                        <li><strong>Intelligent campaign optimization</strong></li>
+                        <li><strong>Predictive analytics & alerts</strong></li>
+                        <li>Priority support</li>
+                        <li>Monthly masterclass access</li>
+                    </ul>
+                    <a href="#contact" class="cta-button">Scale Up</a>
+                </div>
+
+                <div class="pricing-card">
+                    <h3>Enterprise</h3>
+                    <div class="price">$9,999<span class="price-period">/month</span></div>
+                    <p>Full-stack transformation for established corporates</p>
+                    <ul class="pricing-features">
+                        <li>8 hours dedicated advisory/month</li>
+                        <li>Complete brand development</li>
+                        <li>Custom campaigns & copywriting</li>
+                        <li>Weekly strategy sessions</li>
+                        <li><strong>24/7 intelligent monitoring</strong></li>
+                        <li><strong>Real-time competitive tracking</strong></li>
+                        <li><strong>Custom automation systems</strong></li>
+                        <li>White-glove support</li>
+                        <li>Team training included</li>
+                    </ul>
+                    <a href="#contact" class="cta-button">Transform Now</a>
+                </div>
+            </div>
+
+            <!-- ROI Calculator -->
+            <div class="roi-calculator">
+                <div class="section-header">
+                    <h2>Calculate Your Potential ROI</h2>
+                    <p class="subtitle">See what strategic digitization could mean for your bottom line</p>
+                </div>
+
+                <div class="calculator-grid">
+                    <div>
+                        <div class="calculator-input">
+                            <label for="current-revenue">Current Monthly Revenue ($)</label>
+                            <input type="number" id="current-revenue" placeholder="50000" value="50000">
+                        </div>
+
+                        <div class="calculator-input">
+                            <label for="conversion-rate">Current Conversion Rate (%)</label>
+                            <input type="number" id="conversion-rate" placeholder="2.5" value="2.5" step="0.1">
+                        </div>
+
+                        <div class="calculator-input">
+                            <label for="monthly-visitors">Monthly Website Visitors</label>
+                            <input type="number" id="monthly-visitors" placeholder="5000" value="5000">
+                        </div>
+
+                        <div class="calculator-input">
+                            <label for="plan-tier">Select Your Plan</label>
+                            <select id="plan-tier">
+                                <option value="starter">Starter - $1,999/mo</option>
+                                <option value="growth" selected>Growth - $4,499/mo</option>
+                                <option value="enterprise">Enterprise - $9,999/mo</option>
+                            </select>
+                        </div>
+
+                        <button class="cta-button" onclick="calculateROI()">Calculate My ROI</button>
+                    </div>
+
+                    <div class="calculator-result">
+                        <h3 style="margin-bottom: 1.5rem; color: var(--navy);">Projected Results</h3>
+                        <div class="result-row">
+                            <span>Improved Conversion Rate</span>
+                            <span class="result-value" id="new-conversion">4.5%</span>
+                        </div>
+                        <div class="result-row">
+                            <span>Additional Monthly Conversions</span>
+                            <span class="result-value" id="new-conversions">100</span>
+                        </div>
+                        <div class="result-row">
+                            <span>Additional Monthly Revenue</span>
+                            <span class="result-value" id="new-revenue">$35,000</span>
+                        </div>
+                        <div class="result-row">
+                            <span>Annual Revenue Increase</span>
+                            <span class="result-value" id="annual-increase">$420,000</span>
+                        </div>
+                        <div class="result-row">
+                            <span><strong>Your ROI</strong></span>
+                            <span class="result-value" id="roi-value">678%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Logic In Action</h2>
+                <p class="subtitle">Real results from real businesses that launched with logic</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"We went from analog chaos to digital clarity in 90 days. Revenue up 340%, team efficiency doubled. LogicLaunch didn't just digitize us—they transformed our entire business model."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SF</div>
+                        <div class="author-info">
+                            <h4>Sarah Fischer</h4>
+                            <p>CEO, TechFlow Solutions</p>
+                        </div>
+                    </div>
+                    <div class="metrics">📈 340% Revenue Growth | 6-Month Engagement</div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"The copywriting alone paid for itself. Our landing page conversion rate went from 1.8% to 6.2%. But what really impressed me? Their system caught a conversion drop at 2 AM and had recommendations waiting in my inbox by morning. That's the kind of intelligence you can't buy elsewhere."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MR</div>
+                        <div class="author-info">
+                            <h4>Marcus Rodriguez</h4>
+                            <p>Founder, GrowthStack</p>
+                        </div>
+                    </div>
+                    <div class="metrics">🎯 244% Conversion Increase | Ongoing Partnership</div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Finally, someone who thinks like a business strategist, not just a marketer. They helped us position our SaaS product properly and our MRR tripled in 4 months."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AK</div>
+                        <div class="author-info">
+                            <h4>Amara Khan</h4>
+                            <p>CMO, CloudMetrics</p>
+                        </div>
+                    </div>
+                    <div class="metrics">💰 $280K Additional ARR | 4-Month Project</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tutorials Section -->
+    <section id="tutorials" class="tutorials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Learn While You Launch</h2>
+                <p class="subtitle">Free resources and premium tutorials to accelerate your digital journey</p>
+            </div>
+
+            <div class="tutorials-grid">
+                <div class="tutorial-card">
+                    <span class="tutorial-tag">FREE RESOURCE</span>
+                    <div class="tutorial-content">
+                        <h3>The Digital Readiness Blueprint</h3>
+                        <div class="tutorial-meta">
+                            <span>📄 PDF Guide</span>
+                            <span>⏱️ 15-min read</span>
+                        </div>
+                        <p>A comprehensive assessment tool to evaluate your company's digital maturity and identify transformation priorities. Includes scoring framework and action plan template.</p>
+                        <a href="#download" class="cta-button">Download Free</a>
+                    </div>
+                </div>
+
+                <div class="tutorial-card">
+                    <span class="tutorial-tag">FREE RESOURCE</span>
+                    <div class="tutorial-content">
+                        <h3>Conversion Copywriting Formulas</h3>
+                        <div class="tutorial-meta">
+                            <span>📊 Template Pack</span>
+                            <span>⏱️ Instant Download</span>
+                        </div>
+                        <p>7 proven copywriting frameworks that convert. Includes before/after examples, fill-in-the-blank templates, and our signature pun integration guide.</p>
+                        <a href="#download" class="cta-button">Get Templates</a>
+                    </div>
+                </div>
+
+                <div class="tutorial-card">
+                    <span class="tutorial-tag">PREMIUM</span>
+                    <div class="tutorial-content">
+                        <h3>30 Days to Digital Mastery</h3>
+                        <div class="tutorial-meta">
+                            <span>🎥 Video Course</span>
+                            <span>⏱️ 8 hours</span>
+                        </div>
+                        <p>Step-by-step video course covering strategy, execution, and optimization. Includes tools, scripts, and weekly implementation challenges. Client-exclusive access.</p>
+                        <a href="#pricing" class="cta-button">Unlock with Plan</a>
+                    </div>
+                </div>
+
+                <div class="tutorial-card">
+                    <span class="tutorial-tag">PREMIUM</span>
+                    <div class="tutorial-content">
+                        <h3>Monthly Strategy Masterclass</h3>
+                        <div class="tutorial-meta">
+                            <span>🎤 Live Session</span>
+                            <span>⏱️ 90 minutes</span>
+                        </div>
+                        <p>Interactive monthly sessions covering emerging trends, client case studies, and Q&A. Network with other growth-focused leaders. Recording access included.</p>
+                        <a href="#pricing" class="cta-button">Join as Client</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contact" class="cta-section">
+        <div class="container">
+            <h2>Ready to Launch with Logic?</h2>
+            <p>Book a free 30-minute strategic assessment. No sales pitch—just value.</p>
+            <div class="cta-buttons">
+                <a href="mailto:paulsyamba@gmail.com" class="cta-button">Book Free Assessment</a>
+                <a href="#pricing" class="cta-button secondary">View Pricing</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="logo" style="margin-bottom: 1rem;">Logic<span>Launch</span></div>
+            <p>Strategic Digital Transformation | Business Development | Conversion Copywriting</p>
+            <p style="margin-top: 1rem; font-size: 0.9rem;">© 2026 LogicLaunch. Where logic meets launch.</p>
+        </div>
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        // ROI Calculator Logic
+        function calculateROI() {
+            const currentRevenue = parseFloat(document.getElementById('current-revenue').value) || 50000;
+            const currentConversion = parseFloat(document.getElementById('conversion-rate').value) || 2.5;
+            const monthlyVisitors = parseFloat(document.getElementById('monthly-visitors').value) || 5000;
+            const planTier = document.getElementById('plan-tier').value;
+
+            // Plan-based improvement multipliers (conservative estimates)
+            const improvements = {
+                starter: { conversionBoost: 1.6, investmentCost: 1999 },
+                growth: { conversionBoost: 1.8, investmentCost: 4499 },
+                enterprise: { conversionBoost: 2.2, investmentCost: 9999 }
+            };
+
+            const plan = improvements[planTier];
+            
+            // Calculate new conversion rate
+            const newConversion = (currentConversion * plan.conversionBoost).toFixed(1);
+            
+            // Calculate additional conversions
+            const currentConversions = (monthlyVisitors * currentConversion) / 100;
+            const newConversions = (monthlyVisitors * newConversion) / 100;
+            const additionalConversions = Math.round(newConversions - currentConversions);
+            
+            // Calculate average transaction value from current revenue and conversions
+            const avgTransactionValue = currentRevenue / currentConversions;
+            
+            // Calculate additional revenue
+            const additionalRevenue = additionalConversions * avgTransactionValue;
+            const annualIncrease = additionalRevenue * 12;
+            
+            // Calculate ROI
+            const annualInvestment = plan.investmentCost * 12;
+            const roi = ((annualIncrease - annualInvestment) / annualInvestment * 100).toFixed(0);
+
+            // Update display
+            document.getElementById('new-conversion').textContent = newConversion + '%';
+            document.getElementById('new-conversions').textContent = additionalConversions.toLocaleString();
+            document.getElementById('new-revenue').textContent = '$' + Math.round(additionalRevenue).toLocaleString();
+            document.getElementById('annual-increase').textContent = '$' + Math.round(annualIncrease).toLocaleString();
+            document.getElementById('roi-value').textContent = roi + '%';
+        }
+
+        // Initialize calculator on page load
+        window.addEventListener('DOMContentLoaded', calculateROI);
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+   
